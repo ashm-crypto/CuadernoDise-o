@@ -5,4 +5,4 @@
 
 Resúmenes de las clases de la Unidad 2
 
-- [Tema 1: Selección y codificación de datos](./tema1.md)
+- [Tema 1: Selección y codificación de datos](semana5.md)
