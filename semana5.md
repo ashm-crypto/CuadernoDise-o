@@ -1,7 +1,7 @@
 [Regresar al índice](Unidad2.md)
 # Selección y codificación de datos
  
-**Diseño de Circuitos · Unidad 2 · Semana 5**
+**Diseño de Circuitos · Semana 5**
 Decodificador, codificador, MUX, DEMUX y display de 7 segmentos
  
 ---
