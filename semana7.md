@@ -1,7 +1,7 @@
 [Regresar al índice](Unidad2.md)
 # Latches y señal de reloj
 
-**Semana 7**
+Diseño de Circuitos · Semana 7
 
 ---
 
